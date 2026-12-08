@@ -30,7 +30,8 @@ function naplozo(req,res, next) {
 function nemTalalhato(req,res,next) {
     res.status(404).json({hiba:"Nincs ilyen végpont!"})
 }
-
+ 
+ 
 app.use(express.json())
 app.use(naplozo)
 
